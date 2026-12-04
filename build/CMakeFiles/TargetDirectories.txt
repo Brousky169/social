@@ -1,0 +1,3 @@
+/home/brousky/social/build/CMakeFiles/main.dir
+/home/brousky/social/build/CMakeFiles/edit_cache.dir
+/home/brousky/social/build/CMakeFiles/rebuild_cache.dir

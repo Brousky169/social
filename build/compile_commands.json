@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/brousky/social/build",
+  "command": "/usr/bin/g++   -g -std=gnu++11 -o CMakeFiles/main.dir/main.cpp.o -c /home/brousky/social/main.cpp",
+  "file": "/home/brousky/social/main.cpp",
+  "output": "CMakeFiles/main.dir/main.cpp.o"
+}
+]
